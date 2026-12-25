@@ -3,7 +3,7 @@
 A personal practice project in Excel using 12 months of made-up sample data.
 It is not data from any real company.
 
-![Dashboard](images/dashboard.png)
+![dashboard](images/dashboard.png)
 
 ## What it shows
 - Sales, costs, profit and profit margin
